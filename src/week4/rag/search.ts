@@ -9,7 +9,7 @@ export async function searchDocs(query: string) {
     url: "http://localhost:8000",
   });
 
-  const docs = await store.similaritySearch(query, 5);
+  const docs = await store.similaritySearch(query, 2);
 
   if (!docs.length) {
     console.log("未检索到结果");
